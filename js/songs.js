@@ -466,6 +466,104 @@ const SONGS = [
   { t: "Earth, Wind & Fire", a: "BOYNEXTDOOR", y: 2024, tags: ["fun", "romantic", "energetic", "upbeat"] },
   { t: "Nice Guy", a: "BOYNEXTDOOR", y: 2024, tags: ["confident", "fun", "upbeat", "smooth"] },
 
+  // ══ STUDENT REQUEST BATCH (added 2026-11-29, newer songs checked by Nagi) ══
+  // Tags on 2026 songs are best guesses from reviews; retag them once you've listened!
+  // ── BTS ──
+  { t: "Boy In Luv", a: "BTS", y: 2014, tags: ["intense", "romantic", "energetic", "nostalgic"] },
+  { t: "DOPE", a: "BTS", y: 2015, tags: ["hype", "confident", "energetic", "fun"] },
+  { t: "Silver Spoon (Baepsae)", a: "BTS", y: 2015, tags: ["hype", "fierce", "fun", "intense"] },
+  { t: "Not Today", a: "BTS", y: 2017, tags: ["powerful", "fierce", "hype", "intense"] },
+  { t: "Anpanman", a: "BTS", y: 2018, tags: ["fun", "happy", "warm", "upbeat"] },
+  { t: "Magic Shop", a: "BTS", y: 2018, tags: ["warm", "soft", "emotional", "beautiful"] },
+  { t: "Make It Right", a: "BTS", y: 2019, tags: ["romantic", "chill", "smooth", "warm"] },
+  { t: "Dionysus", a: "BTS", y: 2019, tags: ["hype", "intense", "powerful", "mystical"] },
+  { t: "My Universe (with Coldplay)", a: "BTS", y: 2021, tags: ["romantic", "dreamy", "beautiful", "upbeat"] },
+  { t: "Run BTS", a: "BTS", y: 2022, tags: ["hype", "energetic", "nostalgic", "fun"] },
+  { t: "Take Two", a: "BTS", y: 2023, tags: ["warm", "nostalgic", "emotional", "chill"] },
+  { t: "SWIM", a: "BTS", y: 2026, tags: ["upbeat", "nostalgic", "warm", "emotional"] },
+  // ── BTS solos ──
+  { t: "Chicken Noodle Soup (feat. Becky G)", a: "j-hope", y: 2019, tags: ["fun", "hype", "upbeat", "nostalgic"] },
+  { t: "MORE", a: "j-hope", y: 2022, tags: ["intense", "dark", "powerful", "fierce"] },
+  { t: "Arson", a: "j-hope", y: 2022, tags: ["intense", "dark", "emotional", "powerful"] },
+  { t: "Sweet Dreams (feat. Miguel)", a: "j-hope", y: 2025, tags: ["romantic", "smooth", "soft", "dreamy"] },
+  { t: "MONA LISA", a: "j-hope", y: 2025, tags: ["romantic", "fun", "confident", "smooth"] },
+  { t: "Super Tuna", a: "Jin", y: 2021, tags: ["fun", "cute", "happy"] },
+  { t: "I'll Be There", a: "Jin", y: 2024, tags: ["upbeat", "nostalgic", "energetic", "happy"] },
+  { t: "Don't Say You Love Me", a: "Jin", y: 2025, tags: ["sad", "emotional", "romantic", "soft"] },
+  { t: "Haegeum", a: "Agust D (SUGA)", y: 2023, tags: ["fierce", "intense", "powerful", "artistic"] },
+  { t: "People Pt.2 (feat. IU)", a: "Agust D (SUGA)", y: 2023, tags: ["chill", "emotional", "soft", "nostalgic"] },
+  { t: "LOST!", a: "RM", y: 2024, tags: ["energetic", "emotional", "artistic", "upbeat"] },
+  { t: "Come back to me", a: "RM", y: 2024, tags: ["chill", "dreamy", "soft", "artistic"] },
+  { t: "Promise", a: "Jimin", y: 2018, tags: ["soft", "emotional", "warm", "chill"] },
+  { t: "Filter", a: "Jimin", y: 2020, tags: ["smooth", "romantic", "confident", "fun"] },
+  { t: "Rainy Days", a: "V", y: 2023, tags: ["chill", "soft", "sad", "smooth"] },
+  { t: "Winter Ahead (with PARK HYO SHIN)", a: "V", y: 2024, tags: ["romantic", "soft", "warm", "beautiful"] },
+  { t: "Stay Alive (Prod. SUGA)", a: "Jungkook", y: 2022, tags: ["emotional", "powerful", "intense", "beautiful"] },
+  { t: "Dreamers", a: "Jungkook", y: 2022, tags: ["happy", "powerful", "upbeat", "warm"] },
+  // ── D.O. / LNGSHOT ──
+  { t: "Rose", a: "D.O.", y: 2021, tags: ["romantic", "soft", "warm", "chill"] },
+  { t: "Popcorn", a: "D.O.", y: 2024, tags: ["happy", "cute", "romantic", "upbeat"] },
+  { t: "Mars", a: "D.O.", y: 2024, tags: ["romantic", "dreamy", "soft", "warm"] },
+  { t: "Sing Along", a: "D.O.", y: 2025, tags: ["happy", "fun", "upbeat", "chill"] },
+  { t: "Moonwalkin'", a: "LNGSHOT", y: 2026, tags: ["cool", "confident", "smooth", "fun"] },
+  { t: "Saucin'", a: "LNGSHOT", y: 2026, tags: ["confident", "hype", "cool"] },
+  // ── TWS ──
+  { t: "Last Festival", a: "TWS", y: 2024, tags: ["nostalgic", "emotional", "warm", "upbeat"] },
+  { t: "Countdown!", a: "TWS", y: 2025, tags: ["energetic", "upbeat", "happy", "fun"] },
+  { t: "OVERDRIVE", a: "TWS", y: 2025, tags: ["energetic", "hype", "romantic", "fun"] },
+  { t: "You, You", a: "TWS", y: 2026, tags: ["romantic", "upbeat", "warm"] },
+  // ── BLACKPINK solos ──
+  { t: "You & Me", a: "JENNIE", y: 2023, tags: ["romantic", "dreamy", "soft", "smooth"] },
+  { t: "Mantra", a: "JENNIE", y: 2024, tags: ["confident", "fun", "upbeat", "cool"] },
+  { t: "ZEN", a: "JENNIE", y: 2025, tags: ["confident", "cool", "mystical", "intense"] },
+  { t: "ExtraL (feat. Doechii)", a: "JENNIE", y: 2025, tags: ["confident", "fierce", "hype", "cool"] },
+  { t: "Handlebars (feat. Dua Lipa)", a: "JENNIE", y: 2025, tags: ["fun", "upbeat", "romantic", "energetic"] },
+  { t: "number one girl", a: "ROSÉ", y: 2024, tags: ["sad", "emotional", "soft", "beautiful"] },
+  { t: "toxic till the end", a: "ROSÉ", y: 2024, tags: ["upbeat", "emotional", "fun", "nostalgic"] },
+  { t: "ROCKSTAR", a: "LISA", y: 2024, tags: ["confident", "cool", "fierce", "hype"] },
+  { t: "New Woman (feat. Rosalía)", a: "LISA", y: 2024, tags: ["confident", "upbeat", "fun", "powerful"] },
+  { t: "Moonlit Floor", a: "LISA", y: 2024, tags: ["romantic", "smooth", "chill", "nostalgic"] },
+  { t: "Born Again (feat. Doja Cat & RAYE)", a: "LISA", y: 2025, tags: ["confident", "fun", "nostalgic", "upbeat"] },
+  { t: "All Eyes On Me", a: "JISOO", y: 2023, tags: ["confident", "energetic", "fun"] },
+  { t: "earthquake", a: "JISOO", y: 2025, tags: ["romantic", "upbeat", "dreamy", "fun"] },
+  // ── ILLIT ──
+  { t: "Almond Chocolate", a: "ILLIT", y: 2025, tags: ["cute", "soft", "romantic", "dreamy"] },
+  { t: "NOT CUTE ANYMORE", a: "ILLIT", y: 2025, tags: ["confident", "fun", "cool", "cute"] },
+  { t: "It's Me", a: "ILLIT", y: 2026, tags: ["cute", "confident", "upbeat", "happy"] },
+  // ── NewJeans ──
+  { t: "Zero", a: "NewJeans", y: 2023, tags: ["fun", "upbeat", "happy", "cute"] },
+  { t: "New Jeans", a: "NewJeans", y: 2023, tags: ["fun", "chill", "nostalgic", "cute"] },
+  { t: "Cool With You", a: "NewJeans", y: 2023, tags: ["romantic", "dreamy", "chill", "soft"] },
+  { t: "Get Up", a: "NewJeans", y: 2023, tags: ["dreamy", "soft", "chill"] },
+  { t: "ASAP", a: "NewJeans", y: 2023, tags: ["chill", "smooth", "romantic", "nostalgic"] },
+  { t: "Right Now", a: "NewJeans", y: 2024, tags: ["upbeat", "fun", "energetic", "nostalgic"] },
+  // ── IVE ──
+  { t: "Either Way", a: "IVE", y: 2023, tags: ["emotional", "soft", "confident", "beautiful"] },
+  { t: "Off The Record", a: "IVE", y: 2023, tags: ["smooth", "romantic", "nostalgic", "chill"] },
+  { t: "Accendio", a: "IVE", y: 2024, tags: ["mystical", "fierce", "intense", "powerful"] },
+  { t: "ATTITUDE", a: "IVE", y: 2025, tags: ["confident", "cool", "chill", "upbeat"] },
+  { t: "XOXZ", a: "IVE", y: 2025, tags: ["romantic", "cute", "upbeat", "fun"] },
+  // ── KISS OF LIFE ──
+  { t: "Shhh", a: "KISS OF LIFE", y: 2023, tags: ["confident", "cool", "smooth", "fierce"] },
+  { t: "Bad News", a: "KISS OF LIFE", y: 2023, tags: ["confident", "smooth", "cool", "fun"] },
+  { t: "Get Loud", a: "KISS OF LIFE", y: 2024, tags: ["hype", "confident", "energetic", "fierce"] },
+  { t: "Lips Hips Kiss", a: "KISS OF LIFE", y: 2025, tags: ["confident", "smooth", "romantic", "fun"] },
+  { t: "Who is she", a: "KISS OF LIFE", y: 2026, tags: ["confident", "cool", "mystical"] },
+  { t: "SWEAT", a: "KISS OF LIFE", y: 2026, tags: ["hype", "energetic", "confident"] },
+  // ── JEON SOMI ──
+  { t: "BIRTHDAY", a: "JEON SOMI", y: 2019, tags: ["fun", "happy", "upbeat", "confident"] },
+  { t: "What You Waiting For", a: "JEON SOMI", y: 2020, tags: ["confident", "upbeat", "romantic", "fun"] },
+  { t: "XOXO", a: "JEON SOMI", y: 2021, tags: ["romantic", "fun", "cute", "upbeat"] },
+  { t: "Fast Forward", a: "JEON SOMI", y: 2023, tags: ["upbeat", "romantic", "nostalgic", "fun"] },
+  { t: "Ice Cream", a: "JEON SOMI", y: 2024, tags: ["cute", "fun", "happy", "upbeat"] },
+  { t: "CLOSER", a: "JEON SOMI", y: 2025, tags: ["romantic", "confident", "smooth", "upbeat"] },
+  // ── izna / A2O LITE ──
+  { t: "IZNA", a: "izna", y: 2024, tags: ["confident", "fierce", "energetic"] },
+  { t: "SIGN", a: "izna", y: 2025, tags: ["confident", "cool", "upbeat"] },
+  { t: "Mamma Mia", a: "izna", y: 2025, tags: ["fun", "confident", "energetic", "upbeat"] },
+  { t: "Metronome", a: "izna", y: 2026, tags: ["energetic", "confident", "fun"] },
+  { t: "NEON", a: "A2O LITE", y: 2026, tags: ["energetic", "futuristic", "fun", "nostalgic"] },
+
   // ── Soloists, OSTs + more ──
   { t: "Beautiful", a: "Crush", y: 2017, tags: ["romantic", "soft", "beautiful", "warm"] },
   { t: "Any Song", a: "ZICO", y: 2020, tags: ["fun", "happy", "chill", "upbeat"] },
@@ -492,14 +590,15 @@ const GROUP_TYPES = {
     "Girls' Generation", "TAEYEON", "2NE1", "Wonder Girls", "aespa", "ITZY", "NewJeans",
     "ILLIT", "LE SSERAFIM", "IVE", "(G)I-DLE", "BABYMONSTER", "MAMAMOO", "HWASA",
     "NMIXX", "STAYC", "KISS OF LIFE", "MEOVV", "Hearts2Hearts", "SUNMI", "CHUNG HA", "Brave Girls",
-    "GFRIEND", "Davichi", "Heize", "BOL4", "LEE HI", "Baek Yerin", "BIBI", "WJSN", "OH MY GIRL", "LOONA", "JEON SOMI"
+    "GFRIEND", "Davichi", "Heize", "BOL4", "LEE HI", "Baek Yerin", "BIBI", "WJSN", "OH MY GIRL", "LOONA", "JEON SOMI", "izna", "A2O LITE"
   ],
   boy: [
     "BTS", "Jungkook", "Jimin", "V", "Jin", "RM", "Agust D", "CORTIS", "EXO", "BAEKHYUN",
     "SHINee", "TAEMIN", "BIGBANG", "G-DRAGON", "TAEYANG", "Stray Kids", "SEVENTEEN",
     "TOMORROW X TOGETHER", "ENHYPEN", "NCT 127", "NCT DREAM", "NCT U", "ATEEZ", "DAY6",
     "ZEROBASEONE", "RIIZE", "TWS", "BOYNEXTDOOR", "SUPER JUNIOR", "2PM", "BTOB", "MONSTA X",
-    "WINNER", "iKON", "Wanna One", "THE BOYZ", "TREASURE", "Crush", "ZICO"
+    "WINNER", "iKON", "Wanna One", "THE BOYZ", "TREASURE", "Crush", "ZICO",
+    "j-hope", "D.O.", "LNGSHOT"
   ],
   mixed: ["AKMU"]
 };

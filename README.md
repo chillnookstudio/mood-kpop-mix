@@ -70,10 +70,15 @@ gh api -X POST repos/chillnookstudio/mood-kpop-mix/pages -f "source[branch]=main
 ## 6. History
 - 2026-04: v1 built (3 files, 43 songs, 12 artists). Kept in `v1-original/`.
 - 2026-11-29: **2.0, launched on Chill Nook Studio.**
-  - **Songs:** 307 songs from 81 artists (146 girl-group, 159 boy-group, 2 mixed), each with a year, and 182 words/phrases understood. Corrected credits: the 4 "NJZ" songs are now credited to NewJeans (their release name), and the made-up EXO "Can You Feel It" was replaced with "Don't Fight The Feeling" (checked by Nagi).
+  - **Songs:** 307 songs from 81 artists (146 girl-group, 159 boy-group, 2 mixed) at launch, each with a year, and 182 words/phrases understood. Corrected credits: the 4 "NJZ" songs are now credited to NewJeans (their release name), and the made-up EXO "Can You Feel It" was replaced with "Don't Fight The Feeling" (checked by Nagi).
   - **New features:** an MV button per song, color-coded mood families, save mixes on the device (name them, open, delete), and download as an image (PNG) or PDF.
   - **Look and safety:** pastel dark mode, phone layout (chips swipe in one row), and songs fade in one by one. Added the safety card plus comfort mix.
   - **Fixes:** typed text could run as code on the page (fixed), inline click handlers that the CSP would block, a duplicate tag, combo messages that only worked in one word order, and stretched words like "happyyy".
   - **Studio setup:** © footer, LICENSE, privacy page, GoatCounter, CSP, self-hosted font, homepage card moved into **music**, sitemap.
   - **Testing:** checked in headless Chrome at 375px (light, dark, save, crisis) and desktop.
   - Same day, at the student's request: more boy-group songs (more BTS + solo members, ENHYPEN, and the new group **CORTIS**: What You Want, GO!, FaSHioN, JoyRide, Lullaby), more sad/soft girl-group songs, and the **All · Girl groups · Boy groups** switch (also shown on saved mixes and the download card). Newer releases were checked by Nagi; NCT DREAM "Smoothie", V "FRI(END)S" and TREASURE "Darari" were left out because they couldn't be confirmed.
+- 2026-11-29 (later): **student request batch, +84 songs → 391 songs from 86 artists (190 girl-group, 199 boy-group, 2 mixed).**
+  - **More from:** BTS (including "SWIM", the 2026 *ARIRANG* title track), BTS solos (j-hope, Jin, SUGA/Agust D, RM, Jimin, V, Jungkook), BLACKPINK solos (JENNIE, ROSÉ, LISA, JISOO), ILLIT, NewJeans, IVE, KISS OF LIFE, TWS and JEON SOMI.
+  - **New artists:** D.O., LNGSHOT, izna, A2O LITE.
+  - Newer releases were checked by Nagi. Left out where sources conflicted: IVE 2026, Jennie 2026 EP and ILLIT "I'll Arrest You". LISA's 2025 lead single has a swear word in its title, so "Born Again" is used instead.
+  - Tags on 2026 songs are best guesses from reviews; the student may retag them.
