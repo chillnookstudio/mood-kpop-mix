@@ -7,6 +7,13 @@
 
 /* Nunito, stored on this site (no Google Fonts request). SIL OFL, see fonts/OFL.txt */
 @font-face {
+  font-family: "Great Vibes";
+  src: url("../fonts/great-vibes-latin.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
   font-family: "Nunito";
   src: url("../fonts/nunito-latin.woff2") format("woff2");
   font-weight: 200 1000;
@@ -372,4 +379,140 @@ button { font-family: inherit; }
   body { background: #fff; color: #222; }
   .topbar, .hints, .input-area, .actions, .saved, .site-footer, .notes, .safety, .gentle { display: none !important; }
   .container { box-shadow: none; border: none; background: #fff; }
+}
+
+/* ============================================================
+   About page: THE ALBUM (flip-through pages; see js/album.js)
+   ============================================================ */
+:root { --page: #fffafd; --page-edge: rgba(206, 147, 216, 0.35); }
+:root[data-theme="dark"] { --page: #2b2142; --page-edge: rgba(220, 176, 240, 0.22); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --page: #2b2142; --page-edge: rgba(220, 176, 240, 0.22); } }
+
+/* one color per page/track, from the mood palette */
+.t-cover { --c: #f48fb1; } .t-sunny { --c: #ffcf5c; } .t-lilac { --c: #a98cf0; }
+.t-blush { --c: #f38fb6; } .t-sky { --c: #8fc4f0; } .t-mint { --c: #6fd1ae; }
+
+.album-wrap { max-width: 560px; width: 100%; margin: 0 auto; }
+.album { position: relative; perspective: 2000px; }
+
+.page {
+  position: relative;
+  padding: 30px 28px 54px 34px;
+  border-radius: 6px 26px 26px 6px;          /* bound on the left, like a booklet */
+  border: 1.5px solid var(--page-edge);
+  background:
+    linear-gradient(90deg, rgba(60, 30, 90, 0.10), transparent 22px),               /* spine shadow */
+    linear-gradient(150deg, color-mix(in srgb, var(--c) 18%, var(--page)), var(--page) 55%);
+  box-shadow: var(--shadow);
+  color: var(--text);
+  margin-bottom: 16px;                          /* only matters without JavaScript */
+}
+.page p, .page li { font-size: 0.95rem; margin-bottom: 10px; }
+.page ul { padding-left: 1.15em; }
+.page a { color: var(--accent); }
+.page-title { display: flex; align-items: center; gap: 10px; font-size: 1.3rem; font-weight: 900; margin-bottom: 14px; }
+.track-no { font-size: 0.75rem !important; font-weight: 900; letter-spacing: 0.14em; text-transform: uppercase; color: var(--soft); margin-bottom: 4px !important; }
+.tdot { flex: none; width: 13px; height: 13px; border-radius: 50%; background: var(--c); box-shadow: 0 0 0 3px color-mix(in srgb, var(--c) 28%, transparent); }
+.bonus-tag { font-size: 0.68rem; font-weight: 900; letter-spacing: 0.08em; padding: 2px 9px; border-radius: 50px; background: color-mix(in srgb, var(--c) 30%, transparent); color: var(--text); }
+.sign { text-align: right; font-weight: 800; color: var(--accent); }
+.page-foot {
+  position: absolute; left: 34px; right: 28px; bottom: 16px; margin: 0 !important;
+  display: flex; justify-content: space-between;
+  font-size: 0.7rem !important; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: var(--soft);
+}
+
+/* Cover */
+.cover { text-align: center; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.cover-kicker { font-size: 0.78rem !important; font-weight: 900; letter-spacing: 0.14em; text-transform: uppercase; color: var(--soft); }
+.disc {
+  width: min(58vw, 230px); aspect-ratio: 1; border-radius: 50%; margin: 10px auto 18px; position: relative;
+  background:
+    radial-gradient(circle, transparent 0 9%, rgba(255,255,255,0.55) 9.5% 11%, transparent 11.5% 31%, rgba(255,255,255,0.18) 31.5% 32%, transparent 32.5% 52%, rgba(255,255,255,0.18) 52.5% 53%, transparent 53.5%),
+    conic-gradient(from 20deg, #f48fb1, #ce93d8, #90caf9, #8fe3c5, #ffd77a, #f48fb1);
+  box-shadow: 0 10px 30px rgba(180, 120, 200, 0.35), inset 0 0 0 6px rgba(255,255,255,0.35);
+  animation: spin 16s linear infinite;
+}
+.disc span { position: absolute; inset: 44%; border-radius: 50%; background: var(--page); box-shadow: inset 0 0 0 2px var(--page-edge); }
+@keyframes spin { to { transform: rotate(360deg); } }
+.cover-title {
+  font-family: "Great Vibes", "Snell Roundhand", cursive; font-weight: 400;
+  font-size: clamp(3.2rem, 14vw, 4.4rem); line-height: 1.05; padding: 0 0.15em;
+  background: linear-gradient(90deg, var(--title1), var(--title2), var(--title3));
+  -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: transparent;
+}
+.cover-sub { font-size: 1rem !important; font-weight: 900; letter-spacing: 0.4em; text-transform: uppercase; color: var(--muted); margin: 4px 0 16px !important; padding-left: 0.4em; }
+.cover-hint { font-size: 0.8rem !important; color: var(--soft); font-weight: 700; }
+.hint-touch { display: none; }
+@media (hover: none) { .hint-touch { display: inline; } .hint-click { display: none; } }
+
+/* Tracklist */
+.tracklist { list-style: none; display: grid; gap: 6px; }
+.tracklist li { margin: 0 !important; }
+.tracklist a {
+  display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 14px;
+  text-decoration: none; color: var(--text); font-weight: 800; font-size: 0.95rem;
+  background: color-mix(in srgb, var(--c) 12%, transparent);
+  transition: background 0.15s, transform 0.12s;
+}
+.tracklist a:hover { background: color-mix(in srgb, var(--c) 24%, transparent); transform: translateX(3px); }
+.tl-no { font-size: 0.75rem; color: var(--accent); min-width: 18px; }
+.tl-name { flex: 1; }
+.tl-name em { font-weight: 700; color: var(--muted); font-size: 0.85em; }
+.tl-pg { font-size: 0.75rem; color: var(--soft); }
+
+/* Back cover: credits with dotted leaders + "I stan you" */
+.back { display: flex; flex-direction: column; }
+.credits-title { text-align: center; font-size: 0.82rem; font-weight: 900; letter-spacing: 0.14em; text-transform: uppercase; color: var(--soft); margin-bottom: 12px; }
+.credits { display: grid; gap: 7px; }
+.credits div { display: flex; align-items: baseline; gap: 8px; font-size: 0.88rem; }
+.credits div::before { content: ""; order: 2; flex: 1; min-width: 16px; border-bottom: 2px dotted var(--soft); opacity: 0.6; transform: translateY(-4px); }
+.credits dt { order: 1; font-weight: 800; color: var(--muted); white-space: nowrap; }
+.credits dd { order: 3; text-align: right; font-weight: 700; }
+.stan-banner {
+  margin-top: auto; padding: 22px 16px 14px; border-radius: 22px; text-align: center;
+  background: linear-gradient(120deg, color-mix(in srgb, var(--pink) 28%, var(--page)), color-mix(in srgb, var(--lav) 28%, var(--page)) 50%, color-mix(in srgb, var(--blue) 28%, var(--page)));
+  border: 1.5px solid var(--page-edge);
+}
+.back .credits { margin-bottom: 22px; }
+.stan-text {
+  font-family: "Great Vibes", "Snell Roundhand", "Brush Script MT", cursive;
+  font-size: clamp(2.6rem, 11vw, 3.6rem) !important; line-height: 1.15; margin: 0 !important; padding: 0 0.2em;
+  background: linear-gradient(90deg, var(--title1), var(--title2), var(--title3));
+  -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: transparent;
+}
+.stan-hearts { display: block; margin-top: 2px; font-size: 0.85rem; letter-spacing: 0.4em; color: var(--accent); opacity: 0.7; }
+
+/* Flip mode (only when album.js is running) */
+.js-album .page {
+  position: absolute; top: 0; left: 0; right: 0; min-height: 100%; margin: 0;
+  transform-origin: left center;
+  transition: transform 0.75s cubic-bezier(0.3, 0.7, 0.2, 1), box-shadow 0.75s;
+  -webkit-backface-visibility: hidden; backface-visibility: hidden;
+}
+.js-album .page { box-shadow: none; }
+.js-album .page.current { box-shadow: var(--shadow); }
+.js-album .page.flipped { transform: rotateY(-180deg); }
+.js-album .page.turning { z-index: 999 !important; box-shadow: 0 20px 50px rgba(80, 40, 120, 0.3); }
+
+.album-nav { display: none; align-items: center; justify-content: center; gap: 14px; margin-top: 18px; }
+.js-album .album-nav { display: flex; }
+.pg-btn {
+  width: 46px; height: 46px; border-radius: 50%; border: none; cursor: pointer;
+  display: grid; place-items: center; color: #fff;
+  background: linear-gradient(135deg, var(--pink), var(--lav));
+  box-shadow: 0 4px 14px rgba(244, 143, 177, 0.4);
+  transition: transform 0.1s, opacity 0.2s;
+}
+.pg-btn svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+.pg-btn:hover { transform: translateY(-2px); }
+.pg-btn:disabled { opacity: 0.35; cursor: default; transform: none; }
+.pg-dots { display: flex; gap: 7px; flex-wrap: wrap; justify-content: center; }
+.pg-dot { width: 10px; height: 10px; padding: 0; border-radius: 50%; border: none; cursor: pointer; background: var(--input-edge); transition: transform 0.15s, background 0.15s; }
+.pg-dot[aria-current="page"] { background: var(--accent); transform: scale(1.35); }
+.pg-count { display: none; text-align: center; font-size: 0.8rem; font-weight: 700; color: var(--soft); margin-top: 8px; }
+.js-album .pg-count { display: block; }
+
+@media (max-width: 560px) {
+  .page { padding: 26px 20px 50px 26px; }
+  .page-foot { left: 26px; right: 20px; }
 }

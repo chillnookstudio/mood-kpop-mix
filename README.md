@@ -12,6 +12,8 @@ Type a mood or two (or a whole feeling, like "sad but hopeful" or "cozy rainy st
 |---|---|
 | `index.html` | The mixer page (input, mood chips, results, "My saved mixes"). |
 | `privacy/index.html` | Privacy page, linked from the footer. |
+| `about/index.html` | About page as a **flip-through album** (the student's choice: its own style, not a copy of the studio About page). It has 9 pages: cover (spinning CD, "The Album", with "About" below), tracklist, 01 The Idea, 02 How Your Mix Is Made, 03 From Olivia (bonus track, 2 pages, the student's own words; don't change without asking), 04 About the Songs, 05 Before You Press Play, and a back cover with credits plus a cursive "I stan you" banner. The credits say made for **K-pop lovers** (not students). |
+| `js/album.js` | Flips the album pages: 3D page turn, swipe, ‹ › buttons, dots, ← → keys, and `#p5`-style links. Without JavaScript, the pages just stack. |
 | `css/style.css` | All styling: the pastel look, dark mode, phone layout. Colors are tokens at the top. |
 | `js/songs.js` | **All the data**: moods + colors, the song library, synonyms, messages, safety words. Edit this most. |
 | `js/mix.js` | The "brain": reads what you typed, scores songs, picks the message. No page code, so it's testable. |
@@ -20,6 +22,7 @@ Type a mood or two (or a whole feeling, like "sad but hopeful" or "cozy rainy st
 | `js/theme.js` | Applies light/dark before the page paints. |
 | `js/count.js`, `js/count-setup.js` | Anonymous visit counter (GoatCounter, shared studio counter). |
 | `fonts/nunito-latin.woff2` | Nunito, stored on the site (SIL OFL, `fonts/OFL.txt`). |
+| `fonts/great-vibes-latin.woff2` | Great Vibes script font for the "I stan you" banner on the About page (SIL OFL, `fonts/OFL-great-vibes.txt`). |
 | `favicon.svg` | Pastel music-note icon. |
 | `LICENSE` | All rights reserved, with exceptions for the font and counter. |
 | `tests/` | **Not published** (in `.gitignore`). `node tests/test.js` runs 24 checks; `tests/phone.html` + `harness.html` show 4 phone-width states for screenshots. |
@@ -82,3 +85,4 @@ gh api -X POST repos/chillnookstudio/mood-kpop-mix/pages -f "source[branch]=main
   - **New artists:** D.O., LNGSHOT, izna, A2O LITE.
   - Newer releases were checked by Nagi. Left out where sources conflicted: IVE 2026, Jennie 2026 EP and ILLIT "I'll Arrest You". LISA's 2025 lead single has a swear word in its title, so "Born Again" is used instead.
   - Tags on 2026 songs are best guesses from reviews; the student may retag them.
+- 2026-11-29: added an **About page** (`about/`) as a flip-through album: 9 mood-colored pages, swipe/arrows/keys, a tracklist that jumps to pages, the student's note across 2 pages, and a back cover with credits plus an "I stan you" banner (self-hosted Great Vibes script font). Earlier drafts ("Liner Notes", a scrolling page) were replaced at the student's request. The audience is "K-pop lovers".
