@@ -40,6 +40,7 @@ Type a mood or two (or a whole feeling, like "sad but hopeful" or "cozy rainy st
 - **New mood tag:** add it to `MOODS` with a color family and emoji, a line in `MOOD_MESSAGES`, and a line in `NEIGHBORS`.
 - **A mood gives fewer than 12 songs?** Add songs with that tag, or more `NEIGHBORS` for it.
 - After any data change: `node tests/test.js` (must say "24 tests passed").
+- **Before publishing a change to CSS or JS:** bump the `?v=…` stamp on the `<link>`/`<script>` tags in all 3 pages (`index.html`, `privacy/`, `about/`), e.g. `?v=20261129c` → `?v=20261130a`. Otherwise browsers can keep the old file for up to 10 minutes, and a new page with old styles looks broken.
 - Publish: `git add -A && git commit -m "…" && git push` from this folder. Live in about 1 minute (GitHub can cache up to 10).
 
 ## 3. How it works
@@ -86,3 +87,4 @@ gh api -X POST repos/chillnookstudio/mood-kpop-mix/pages -f "source[branch]=main
   - Newer releases were checked by Nagi. Left out where sources conflicted: IVE 2026, Jennie 2026 EP and ILLIT "I'll Arrest You". LISA's 2025 lead single has a swear word in its title, so "Born Again" is used instead.
   - Tags on 2026 songs are best guesses from reviews; the student may retag them.
 - 2026-11-29: added an **About page** (`about/`) as a flip-through album: 9 mood-colored pages, swipe/arrows/keys, a tracklist that jumps to pages, the student's note across 2 pages, and a back cover with credits plus an "I stan you" banner (self-hosted Great Vibes script font). Earlier drafts ("Liner Notes", a scrolling page) were replaced at the student's request. The audience is "K-pop lovers".
+- 2026-11-29: added `?v=` version stamps to all CSS/JS links, after the student saw the new About page looking broken: their browser had cached the old stylesheet.
